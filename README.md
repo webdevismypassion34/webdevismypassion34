@@ -1,3 +1,1 @@
-- 👋 Hi, I’m cheesenoob
-- 📫 You can reach me with discord @cheesenoob
-- 👍 I will find a way to unblock GD 1.20 on school chromebook
+

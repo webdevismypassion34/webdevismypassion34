@@ -1,5 +1,6 @@
 hi my name is webdevismypassion34
 
-I don't like python
+favorite language: javascript
+least favorite language: p*thon
 
-I like javascript...
+i use arch btw
